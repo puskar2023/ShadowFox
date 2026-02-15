@@ -20,10 +20,12 @@ import {
   SiFigma,
   SiExpress,
 } from "react-icons/si";
+import { MapPin } from "lucide-react";
 
 import "./App.css";
 import "./index.css";
-import profile from "./assets/profile.svg";
+import profile from "./assets/profile.jpeg";
+import profilephoto from "./assets/profilephoto.png";
 import project1 from "./assets/project1.svg";
 import project2 from "./assets/project2.svg";
 import project3 from "./assets/project3.svg";
@@ -180,7 +182,7 @@ export default function App() {
           <div className="about-container">
             <div className="about-image">
               <img
-                src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&h=400&fit=crop"
+                src={profilephoto}
                 alt="Profile"
               />
               <div className="glow-circle"></div>
@@ -218,7 +220,8 @@ export default function App() {
                 {/* <SiTypescript /> */}
               </div>
 
-              <button className="about-btn">Download Resume</button>
+              {/* <button className="about-btn">Download Resume</button> */}
+              <a href="https://drive.google.com/file/d/1oaabud5SnpQGN4Mxpz_84dWuZwItWFai/view?usp=sharing" target="main"><button className="about-btn">Download Resume</button></a>
             </div>
           </div>
         </section>
@@ -425,7 +428,7 @@ export default function App() {
                     <span>WebSockets</span>
                   </div>
                   <div className="project-links">
-                    <a href="#" className="project-link">
+                    <a href="https://primegpt-ls30.onrender.com/" className="project-link">
                       → View Project
                     </a>
                     <a
@@ -443,25 +446,23 @@ export default function App() {
                 <div className="project-image-wrapper">
                   <img src={project3} alt="Fitness Tracker" />
                   <div className="project-overlay"></div>
-                  <div className="project-badge">React Native</div>
+                  <div className="project-badge">React</div>
                 </div>
                 <div className="project-content">
-                  <h4>Fitness Tracker Mobile App</h4>
+                  <h4>Recipe Management App</h4>
                   <p>
-                    Cross-platform mobile app for tracking workouts, nutrition,
-                    and progress. Features data visualization and cloud
-                    synchronization.
+                    A React-based Recipe App where users can add, edit, and update recipes using Context API for global state management.
                   </p>
                   <div className="project-tags">
-                    <span>React Native</span>
-                    <span>Redux</span>
-                    <span>Charts</span>
+                    <span>React.js</span>
+                    <span>Context API</span>
+                    <span>React Router DOM</span>
                   </div>
                   <div className="project-links">
                     <a href="#" className="project-link">
                       → View Project
                     </a>
-                    <a href="#" className="project-link">
+                    <a href="https://github.com/puskar2023/react-practice/tree/main/recipe-application" className="project-link">
                       Code
                     </a>
                   </div>
@@ -639,7 +640,7 @@ export default function App() {
           </div>
 
           <div className="resume-download">
-            <a href="#" className="btn-download">
+            <a href="https://drive.google.com/file/d/1oaabud5SnpQGN4Mxpz_84dWuZwItWFai/view?usp=sharing" className="btn-download" target="main">
               ↓ Download Full Resume
             </a>
           </div>
@@ -677,7 +678,7 @@ export default function App() {
                 </p>
               </div>
               <div className="info-card">
-                <div className="info-icon">📍</div>
+                <div className="info-icon"><MapPin size={45} /></div>
                 <h4>Location</h4>
                 <p>Kolkata, India</p>
               </div>
@@ -747,7 +748,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p>&copy; 2024 Puskar Mandal. All rights reserved.</p>
+        <p>&copy; 2026 Puskar Mandal. All rights reserved.</p>
       </footer>
     </div>
   );
