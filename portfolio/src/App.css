@@ -308,7 +308,8 @@ main{
 
 .about-image img {
   width: 340px;
-  border-radius: 6rem 0px 6rem 0px;
+  /* border-radius: 6rem 0px 6rem 0px; */
+  border-radius: 20px;
   object-fit: cover;
   z-index: 2;
   position: relative;

@@ -25,7 +25,7 @@ import { MapPin } from "lucide-react";
 import "./App.css";
 import "./index.css";
 import profile from "./assets/profile.jpeg";
-import profilephoto from "./assets/profilephoto.png";
+import profilesvg from "./assets/profile.svg";
 import project1 from "./assets/project1.svg";
 import project2 from "./assets/project2.svg";
 import project3 from "./assets/project3.svg";
@@ -149,7 +149,7 @@ export default function App() {
                 <h2 className="subtitle">
                   <Typewriter
                     texts={[
-                      "I am a web developer",
+                      "I am a Web Developer",
                       "I integrate AI into web applications",
                       "I optimize performance and scalability",
                       "I build REST APIs with authentication",
@@ -157,9 +157,8 @@ export default function App() {
                   />
                 </h2>
                 <p className="lead">
-                  I design and develop modern, responsive websites and
-                  applications with stunning animations and exceptional user
-                  experiences.
+                  Full-stack developer building scalable, high-performance web applications.
+Passionate about crafting seamless experiences from database to user interface.
                 </p>
                 <div className="hero-cta">
                   <a href="#projects" className="btn">
@@ -182,7 +181,7 @@ export default function App() {
           <div className="about-container">
             <div className="about-image">
               <img
-                src={profilephoto}
+                src={profilesvg}
                 alt="Profile"
               />
               <div className="glow-circle"></div>
@@ -217,6 +216,10 @@ export default function App() {
                 <SiTailwindcss />
                 <SiFramer />
                 <SiNextdotjs />
+                <SiExpress />
+                <SiMongodb />
+                <FaGithub />
+                <SiFigma />
                 {/* <SiTypescript /> */}
               </div>
 
@@ -256,11 +259,6 @@ export default function App() {
                   <h5>JavaScript</h5>
                   <p>ES6+, Async/Await, DOM APIs</p>
                 </div>
-                {/* <div className="skill-card">
-                  <div className="skill-icon"><SiTypescript /></div>
-                  <h5>TypeScript</h5>
-                  <p>Strict typing, Interfaces, Generics</p>
-                </div> */}
                 <div className="skill-card">
                   <div className="skill-icon">
                     <FaHtml5 />
@@ -328,16 +326,6 @@ export default function App() {
                   <h5>MongoDB</h5>
                   <p>NoSQL, Aggregation, Indexing</p>
                 </div>
-                {/* <div className="skill-card">
-                  <div className="skill-icon"><SiPostgresql /></div>
-                  <h5>PostgreSQL</h5>
-                  <p>SQL, Queries, Relationships</p>
-                </div>
-                <div className="skill-card">
-                  <div className="skill-icon"><SiDocker /></div>
-                  <h5>Docker</h5>
-                  <p>Containerization, Deployment</p>
-                </div> */}
                 <div className="skill-card">
                   <div className="skill-icon">
                     <FaGithub />
@@ -468,72 +456,6 @@ export default function App() {
                   </div>
                 </div>
               </article>
-
-              {/* Project 4 */}
-              {/* <article className="project-card reveal-stagger">
-                <div className="project-image-wrapper">
-                  <img src={project1} alt="Design System" />
-                  <div className="project-overlay"></div>
-                  <div className="project-badge">Design System</div>
-                </div>
-                <div className="project-content">
-                  <h4>Component Library & Design System</h4>
-                  <p>Comprehensive Storybook-based component library with 50+ reusable components, accessibility guidelines, and documentation.</p>
-                  <div className="project-tags">
-                    <span>Storybook</span>
-                    <span>TypeScript</span>
-                    <span>A11y</span>
-                  </div>
-                  <div className="project-links">
-                    <a href="#" className="project-link">→ View Project</a>
-                    <a href="#" className="project-link">Code</a>
-                  </div>
-                </div>
-              </article> */}
-
-              {/* Project 5 */}
-              {/* <article className="project-card reveal-stagger">
-                <div className="project-image-wrapper">
-                  <img src={project2} alt="AI Content Generator" />
-                  <div className="project-overlay"></div>
-                  <div className="project-badge">AI Integration</div>
-                </div>
-                <div className="project-content">
-                  <h4>AI Content Generator Platform</h4>
-                  <p>SaaS platform integrating OpenAI API for intelligent content creation. Includes subscription management and usage analytics.</p>
-                  <div className="project-tags">
-                    <span>OpenAI</span>
-                    <span>Stripe</span>
-                    <span>PostgreSQL</span>
-                  </div>
-                  <div className="project-links">
-                    <a href="#" className="project-link">→ View Project</a>
-                    <a href="#" className="project-link">Code</a>
-                  </div>
-                </div>
-              </article> */}
-
-              {/* Project 6 */}
-              {/* <article className="project-card reveal-stagger">
-                <div className="project-image-wrapper">
-                  <img src={project3} alt="Real Estate Portal" />
-                  <div className="project-overlay"></div>
-                  <div className="project-badge">Full Stack</div>
-                </div>
-                <div className="project-content">
-                  <h4>Real Estate Listing Portal</h4>
-                  <p>Advanced real estate platform with map integration, virtual tours, and agent management. Built for scale with 100k+ listings.</p>
-                  <div className="project-tags">
-                    <span>NextJS</span>
-                    <span>Mapbox</span>
-                    <span>PostGIS</span>
-                  </div>
-                  <div className="project-links">
-                    <a href="#" className="project-link">→ View Project</a>
-                    <a href="#" className="project-link">Code</a>
-                  </div>
-                </div>
-              </article> */}
             </div>
           </div>
         </section>
@@ -592,21 +514,6 @@ export default function App() {
                     </ul>
                   </div>
                 </div>
-
-                {/* <div className="timeline-item reveal">
-                  <div className="timeline-marker"></div>
-                  <div className="timeline-content">
-                    <div className="timeline-date">2019 - 2021</div>
-                    <h4>Junior Web Developer</h4>
-                    <p className="timeline-company">StartUp Valley</p>
-                    <ul className="timeline-details">
-                      <li>Built responsive websites with HTML, CSS, JavaScript</li>
-                      <li>Collaborated with designers on UI/UX</li>
-                      <li>Fixed bugs and optimized legacy code</li>
-                      <li>Assisted in database design</li>
-                    </ul>
-                  </div>
-                </div> */}
               </div>
             </div>
 
